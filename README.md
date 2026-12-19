@@ -23,5 +23,7 @@ Self-taught MERN stack developer (Brototype, 2021–2023) → full-stack product
 - LinkedIn: [linkedin.com/in/rahul-p-s](https://www.linkedin.com/in/rahul-p-s)
 - Email: rahulps995@gmail.com
 - Craftech 360: [craftech360.com](https://craftech360.com)
+- Earlier work: [@RahulPSkadumeni](https://github.com/RahulPSkadumeni) — MERN-era projects from 2022–2023
+- Portfolio: [rahulpskadumeni95.github.io/portfolio](https://rahulpskadumeni95.github.io/portfolio/)
 
 > Kerala / Bengaluru, India · Building voice interfaces people actually enjoy talking to.
