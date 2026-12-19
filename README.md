@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=Rahul%20P%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Voice-AI%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Rahul P S — Backend and Voice-AI Engineer" />
+<img src="assets/banner.png" width="100%" alt="Rahul P S — Backend and Voice-AI Engineer" />
 
 <a href="https://github.com/rahulpskadumeni95">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=7C6CFF&center=true&vCenter=true&width=640&lines=Building+realtime+voice+agents+at+Cheeko+AI;LiveKit+%C2%B7+STT+%E2%86%92+LLM+%E2%86%92+TTS;Interactive+installations+at+Craftech+360;Turning+conversations+into+interfaces" alt="Typing intro" />
@@ -115,6 +115,6 @@ Cheeko AI   Realtime voice agents · LiveKit · STT/TTS  ← you are here
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer&text=Press%20start%20to%20talk&fontSize=22&fontColor=ffffff&fontAlignY=72" width="100%" alt="Press start to talk" />
+<img src="assets/footer.png" width="100%" alt="Press start to talk" />
 
 </div>
