@@ -36,6 +36,8 @@
 
 ## 🎯 Current Quest: Cheeko AI (by Altio)
 
+> Build the realtime voice backend for **Cheeko** — Altio's voice-first AI learning companion for children aged 3–10 — so talking to it feels instant, natural and safe. [cheekoai.in](https://www.cheekoai.in/)
+
 ```mermaid
 flowchart LR
     A["🎤 Capture"] --> B["📝 Speech-to-Text"]
