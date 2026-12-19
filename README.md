@@ -8,7 +8,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/CLASS-Voice%20AI%20Engineer-7C6CFF?style=for-the-badge" alt="Class: Voice AI Engineer" />
-  <img src="https://img.shields.io/badge/GUILD-Cheeko%20AI-00C2A8?style=for-the-badge" alt="Guild: Cheeko AI" />
+  <img src="https://img.shields.io/badge/GUILD-Altio%20%C2%B7%20Cheeko%20AI-00C2A8?style=for-the-badge" alt="Guild: Altio, Cheeko AI" />
   <img src="https://img.shields.io/badge/SIDE%20QUEST-Craftech%20360-FF8A00?style=for-the-badge" alt="Side quest: Craftech 360" />
   <img src="https://img.shields.io/badge/BASE-Kerala%20%2F%20Bengaluru-1F6FEB?style=for-the-badge" alt="Base: Kerala / Bengaluru" />
 </p>
@@ -24,7 +24,7 @@
 
 ## 🕹️ Player Profile
 
-> I build the systems behind conversations that feel instant — streaming speech-to-text, LLM reasoning, text-to-speech and low-latency audio transport with **LiveKit**. By day: backend engineering for voice AI at **Cheeko AI**. On the side: interactive installations for large corporate events at **Craftech 360**.
+> I build the systems behind conversations that feel instant — streaming speech-to-text, LLM reasoning, text-to-speech and low-latency audio transport with **LiveKit**. By day: backend engineering for voice AI on **Cheeko AI** (an [Altio](https://altio.me) product). On the side: interactive installations for large corporate events at **Craftech 360**.
 
 | Attribute | Stat |
 |---|---|
@@ -34,7 +34,7 @@
 | 🎪 Side quest | QR entry, interactive games, kinetic LED walls, AI photobooths |
 | 🧭 Origin story | Self-taught MERN developer → experiential tech → voice AI |
 
-## 🎯 Current Quest: Cheeko AI
+## 🎯 Current Quest: Cheeko AI (by Altio)
 
 ```mermaid
 flowchart LR
@@ -74,7 +74,8 @@ flowchart LR
 - 🥉 **First Build** — Trained at Brototype (2021–2023), self-taught MERN stack
 - 🛒 **Merchant** — Shipped a full e-commerce platform: payments (Razorpay + PayPal), coupons, wallet, admin analytics
 - 🎪 **Showrunner** — Interactive installations for large corporate events at Craftech 360
-- 🎙️ **Voice Bender** — Realtime voice-agent backend at Cheeko AI with LiveKit
+- 💊 **Capsoul** — Product work before Cheeko AI
+- 🎙️ **Voice Bender** — Realtime voice-agent backend on Cheeko AI (Altio) with LiveKit
 - 🧊 **Freeze Frame** — AI mini-movie photobooth concept: background freezes, guest moves
 - 🔓 **New Game+** — Fresh GitHub account, same player, higher level
 
@@ -91,7 +92,9 @@ flowchart LR
      ↓
 Craftech    Experiential tech for corporate events
      ↓
-Cheeko AI   Realtime voice agents · LiveKit · STT/TTS  ← you are here
+Capsoul     Product work before Cheeko
+     ↓
+Altio       Cheeko AI · realtime voice agents · LiveKit · STT/TTS  ← you are here
 ```
 
 </details>
@@ -110,6 +113,7 @@ Cheeko AI   Realtime voice agents · LiveKit · STT/TTS  ← you are here
 - 🌐 Portfolio: **[rahulpskadumeni95.github.io/portfolio](https://rahulpskadumeni95.github.io/portfolio/)**
 - 💼 LinkedIn: [linkedin.com/in/rahul-p-s](https://www.linkedin.com/in/rahul-p-s)
 - ✉️ Email: rahulps995@gmail.com
+- 🏢 Altio: [altio.me](https://altio.me) · Cheeko AI
 - 🎪 Craftech 360: [craftech360.com](https://craftech360.com)
 - 🕰️ Earlier work: [@RahulPSkadumeni](https://github.com/RahulPSkadumeni) — MERN-era projects from 2022–2023
 
