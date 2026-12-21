@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="Rahul P S — Backend and Voice-AI Engineer" />
+<img src="assets/banner.png" width="100%" alt="Rahul P S — Senior Software Developer" />
 
 <a href="https://github.com/rahulpskadumeni95">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=7C6CFF&center=true&vCenter=true&width=640&lines=Building+realtime+voice+agents+at+Cheeko+AI;LiveKit+%C2%B7+STT+%E2%86%92+LLM+%E2%86%92+TTS;Interactive+installations+at+Craftech+360;Turning+conversations+into+interfaces" alt="Typing intro" />
 </a>
 
 <p>
-  <img src="https://img.shields.io/badge/CLASS-Voice%20AI%20Engineer-7C6CFF?style=for-the-badge" alt="Class: Voice AI Engineer" />
-  <img src="https://img.shields.io/badge/GUILD-Altio%20%C2%B7%20Cheeko%20AI-00C2A8?style=for-the-badge" alt="Guild: Altio, Cheeko AI" />
+  <img src="https://img.shields.io/badge/CLASS-Senior%20Software%20Developer-7C6CFF?style=for-the-badge" alt="Class: Senior Software Developer" />
+  <img src="https://img.shields.io/badge/GUILD-Altio%20%C2%B7%20Cheeko%20AI%20%2B%20Capsoul-00C2A8?style=for-the-badge" alt="Guild: Altio, Cheeko AI + Capsoul" />
   <img src="https://img.shields.io/badge/SIDE%20QUEST-Craftech%20360-FF8A00?style=for-the-badge" alt="Side quest: Craftech 360" />
   <img src="https://img.shields.io/badge/BASE-Kerala%20%2F%20Bengaluru-1F6FEB?style=for-the-badge" alt="Base: Kerala / Bengaluru" />
 </p>
@@ -24,7 +24,7 @@
 
 ## 🕹️ Player Profile
 
-> I build the systems behind conversations that feel instant — streaming speech-to-text, LLM reasoning, text-to-speech and low-latency audio transport with **LiveKit**. By day: backend engineering for voice AI on **Cheeko AI** (an [Altio](https://altio.me) product). On the side: interactive installations for large corporate events at **Craftech 360**.
+> I build the systems behind conversations that feel instant — streaming speech-to-text, LLM reasoning, text-to-speech and low-latency audio transport with **LiveKit**. By day: Senior Software Developer at [Altio](https://altio.me), building voice AI for **Cheeko AI** and product work on **Capsoul**. On the side: interactive installations for large corporate events at **Craftech 360**.
 
 | Attribute | Stat |
 |---|---|
@@ -76,7 +76,7 @@ flowchart LR
 - 🥉 **First Build** — Trained at Brototype (2021–2023), self-taught MERN stack
 - 🛒 **Merchant** — Shipped a full e-commerce platform: payments (Razorpay + PayPal), coupons, wallet, admin analytics
 - 🎪 **Showrunner** — Interactive installations for large corporate events at Craftech 360
-- 💊 **Capsoul** — Product work before Cheeko AI
+- 💊 **Capsoul** — Altio product work, alongside Cheeko AI
 - 🎙️ **Voice Bender** — Realtime voice-agent backend on Cheeko AI (Altio) with LiveKit
 - 🧊 **Freeze Frame** — AI mini-movie photobooth concept: background freezes, guest moves
 - 🔓 **New Game+** — Fresh GitHub account, same player, higher level
@@ -94,9 +94,7 @@ flowchart LR
      ↓
 Craftech    Experiential tech for corporate events
      ↓
-Capsoul     Product work before Cheeko
-     ↓
-Altio       Cheeko AI · realtime voice agents · LiveKit · STT/TTS  ← you are here
+May 2024–   Altio · Senior Software Developer · Cheeko AI + Capsoul · LiveKit · STT/TTS  ← you are here
 ```
 
 </details>
